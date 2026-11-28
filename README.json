@@ -196,7 +196,7 @@
                 "open_issues": 2,
                 "owner": "homeassistant-projects",
                 "repo": "hass-helium",
-                "stars": 39,
+                "stars": 38,
                 "topics": [
                   "helium",
                   "helium-blockchain",
@@ -647,7 +647,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:46:36.830Z",
+    "last_updated": "2026-11-28T21:47:11.707Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list related to the helium ecosystem",
@@ -659,7 +659,7 @@
       "open_issues": 1,
       "owner": "dansku",
       "repo": "awesome-helium",
-      "stars": 81,
+      "stars": 80,
       "topics": [
         "awesome",
         "awesome-list"
