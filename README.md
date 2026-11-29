@@ -85,7 +85,7 @@ NOTE: These best practices are written targeting non Helium LoRa network provide
 
 ### Home Automation
 
-* [Helium for Home Assistant](https://github.com/rsnodgrass/hass-helium) ⭐ 38 | 🐛 2 | 🌐 Python | 📅 2023-04-11
+* [Helium for Home Assistant](https://github.com/rsnodgrass/hass-helium) ⭐ 39 | 🐛 2 | 🌐 Python | 📅 2023-04-11
 
 ### Mobile Apps
 
@@ -213,4 +213,4 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
